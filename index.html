@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Temas do mimic</title>
+<meta name="description" content="Temas que mudam o mimic inteiro: menus, sons, avisos e abertura. Pegue na Loja, dentro do programa, com as fichas que você ganha jogando.">
+<meta property="og:title" content="Temas do mimic">
+<meta property="og:description" content="Menus, sons, avisos e abertura novos, com as fichas que você ganha jogando.">
+<meta property="og:image" content="https://mimicodedy.github.io/Mimic-Temas/img/laminas-jogos.jpg">
+<link rel="icon" href="img/mimic-icone.png">
+<style>
+:root{--red:#d9001b;--bg:#0b0b10;--card:#14151c;--line:#262934;--mute:#a9aebb;--text:#eceef3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "Segoe UI",system-ui,sans-serif}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ol{margin:0}
+h1,h2{font-weight:900;letter-spacing:-.02em;line-height:1.1}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.w{padding-inline:clamp(18px,5vw,88px)}
+header{display:flex;align-items:center;gap:12px;padding-block:18px;border-bottom:1px solid var(--line)}
+header img{width:40px}
+header b{font-size:20px;font-weight:900;margin-right:auto}
+.bt{display:inline-block;padding:11px 20px;border-radius:12px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.bt:hover{background:#f0213b}
+.topo{padding-block:clamp(44px,8vw,96px) clamp(28px,4vw,52px)}
+.topo h1{font-size:clamp(36px,6vw,72px);max-width:16ch}
+.topo p{margin-top:18px;color:var(--mute);font-size:clamp(17px,1.6vw,21px);max-width:62ch}
+.tema{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:clamp(22px,3vw,52px);align-items:center;padding-block:clamp(28px,4vw,56px);border-top:1px solid var(--line)}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fotos img{border-radius:10px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover}
+.fotos .g{grid-column:1/-1}
+.tema h2{font-size:clamp(30px,3.4vw,46px)}
+.tema p{margin-top:12px;color:var(--mute)}
+.tema ul{margin:16px 0 0;padding-left:20px;display:grid;gap:6px}
+.ficha{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.ficha span{padding:5px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600}
+.ficha .on{background:#12331d;border-color:#1f6b39;color:#8ff0b0}
+.como{padding-block:clamp(36px,5vw,72px);border-top:1px solid var(--line)}
+.como h2{font-size:clamp(26px,3vw,38px)}
+.como ol{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;counter-reset:n}
+.como li{counter-increment:n;border-top:3px solid var(--red);padding-top:14px;color:var(--mute)}
+.como li::before{content:counter(n);display:block;font-weight:900;font-size:26px;color:var(--text)}
+.como li b{display:block;color:var(--text)}
+footer{padding-block:28px 44px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:860px){.tema{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="w"><img src="img/mimic-rosto.svg" alt=""><b>mimic · Temas</b><a class="bt" href="https://mimicodedy.github.io/Mimic-Launcher/">Baixar o mimic</a></header>
+<main>
+<section class="topo w"><h1>Um tema muda o mimic inteiro.</h1><p>Menus, sons, avisos de troféu e abertura. Você pega na Loja, dentro do mimic, com as fichas que ganha jogando. Não custa dinheiro.</p></section>
+
+<section class="tema w" id="laminas">
+ <div class="fotos"><img class="g" src="img/laminas-jogos.jpg" width="1280" height="720" alt="Painel verde do tema Lâminas com o cartão do jogador e a lista da biblioteca"><img src="img/laminas-guia.jpg" width="1280" height="720" loading="lazy" alt="O Guia, uma folha prateada aberta por cima do painel"><img src="img/laminas-abertura.jpg" width="1600" height="900" loading="lazy" alt="Abertura do tema: a esfera com o rosto do mimic e o nome"></div>
+ <div><h2>Lâminas</h2><p>O painel de console de meados dos anos 2000, refeito para os seus jogos.</p>
+ <ul><li>Cinco lâminas coloridas que deslizam na tela</li><li>O Guia abre por cima de qualquer tela</li><li>Troféus aparecem na pílula com a luz verde</li><li>Abertura completa e sons próprios</li></ul>
+ <div class="ficha"><span class="on">Baixa pela Loja do mimic</span><span>1.000 fichas</span><span id="v-laminas" hidden></span></div>
+ <p>Chega na próxima versão do mimic.</p></div>
+</section>
+
+<section class="tema w" id="xmb">
+ <div class="fotos"><img class="g" src="img/xmb-menu.jpg" loading="lazy" alt="Menu do tema XMB com as categorias na horizontal sobre a fita de luz"><img src="img/xmb-jogo.jpg" loading="lazy" alt="Tema XMB com a arte do jogo enchendo a tela"></div>
+ <div><h2>XMB</h2><p>Categorias na horizontal, jogos na vertical e a arte do jogo enchendo a tela.</p>
+ <ul><li>Fita de luz que muda de cor com o mês</li><li>Feito para jogar no sofá, só com o controle</li><li>Música e sons próprios</li></ul>
+ <div class="ficha"><span class="on">Já vem dentro do mimic</span><span>1.000 fichas</span></div></div>
+</section>
+
+<section class="como w"><h2>Como pegar um tema</h2>
+<ol><li><b>Jogue pelo mimic</b>Tempo de jogo e troféus viram fichas.</li><li><b>Compre na Loja</b>Abra Loja, Temas e escolha o seu.</li><li><b>Clique em Baixar</b>O mimic baixa, confere e instala sozinho.</li><li><b>É seu para sempre</b>Pode desinstalar e baixar de novo sem pagar. Com a conta conectada, vale em outros PCs também.</li></ol></section>
+</main>
+<footer class="w">Os temas são criações próprias do mimic, com desenhos e sons refeitos do zero. O mimic não tem ligação com fabricantes de consoles.</footer>
+<script>
+fetch('temas.json').then(r=>r.json()).then(d=>{for(const t of d.temas){const e=document.getElementById('v-'+t.id);if(e){e.textContent='Versão '+t.versao+' · '+Math.max(1,Math.round(t.tamanho/1024))+' KB';e.hidden=false}}}).catch(()=>{});
+</script>
+</body>
+</html>

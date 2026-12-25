@@ -1,0 +1,14 @@
+{
+    "formato":  1,
+    "temas":  [
+                  {
+                      "id":  "laminas",
+                      "nome":  "Lâminas",
+                      "versao":  "1.0.0",
+                      "mimicMin":  "2026.12.24.1",
+                      "arquivo":  "laminas-1.0.0.zip",
+                      "tamanho":  32708,
+                      "sha256":  "de6491cf4c288986236d854765907f8edc01c6d9a16eaec4bdfaea3410bcb9bf"
+                  }
+              ]
+}
