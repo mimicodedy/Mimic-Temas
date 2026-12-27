@@ -7,7 +7,7 @@
 <meta name="description" content="Temas que mudam o mimic inteiro: menus, sons, avisos e abertura. Pegue na Loja, dentro do programa, com as fichas que você ganha jogando.">
 <meta property="og:title" content="Temas do mimic">
 <meta property="og:description" content="Menus, sons, avisos e abertura novos, com as fichas que você ganha jogando.">
-<meta property="og:image" content="https://mimicodedy.github.io/Mimic-Temas/img/laminas-jogos.jpg">
+<meta property="og:image" content="https://mimicodedy.github.io/Mimic-Temas/img/central-inicio.jpg">
 <link rel="icon" href="img/mimic-icone.png">
 <style>
 :root{--red:#d9001b;--bg:#0b0b10;--card:#14151c;--line:#262934;--mute:#a9aebb;--text:#eceef3}
@@ -32,6 +32,7 @@ header b{font-size:20px;font-weight:900;margin-right:auto}
 .fotos img{border-radius:10px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover}
 .fotos .g{grid-column:1/-1}
 .tema h2{font-size:clamp(30px,3.4vw,46px)}
+.novo{font-size:15px;font-weight:700;letter-spacing:0;vertical-align:middle;padding:4px 10px;border-radius:8px;background:var(--red);color:#fff}
 .tema p{margin-top:12px;color:var(--mute)}
 .tema ul{margin:16px 0 0;padding-left:20px;display:grid;gap:6px}
 .ficha{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
@@ -54,11 +55,27 @@ footer{padding-block:28px 44px;border-top:1px solid var(--line);color:var(--mute
 <main>
 <section class="topo w"><h1>Um tema muda o mimic inteiro.</h1><p>Menus, sons, avisos de troféu e abertura. Você pega na Loja, dentro do mimic, com as fichas que ganha jogando. Não custa dinheiro.</p></section>
 
+<section class="tema w" id="central">
+ <div class="fotos"><img class="g" src="img/central-inicio.jpg" width="1280" height="720" alt="Tela inicial do tema Central com a arte do jogo enchendo a tela e a fila de quadros no alto"><img src="img/central-controle.jpg" width="1280" height="720" loading="lazy" alt="A central de controle aberta por cima da tela inicial, com cartões e ícones"><img src="img/central-entrada.jpg" width="1280" height="720" loading="lazy" alt="Entrada do tema: sala iluminada, partículas douradas e a escolha do usuário"></div>
+ <div><h2>Central <small class="novo">Novo</small></h2><p>A tela inicial do console de 2020, com os seus jogos.</p>
+ <ul><li>A arte do jogo escolhido enche a tela</li><li>Cada jogo tem a própria página, com troféus e capturas</li><li>Central de controle por cima de qualquer tela</li><li>Entrada com partículas douradas e música calma</li></ul>
+ <div class="ficha"><span class="on">Baixa pela Loja do mimic</span><span>800 fichas</span><span id="v-central" hidden></span></div>
+ <p class="promo" data-ate="2027-01-07T02:59:59Z" hidden><b>Lançamento: 400 fichas</b>até 6 de janeiro</p></div>
+</section>
+
+<section class="tema w" id="home">
+ <div class="fotos"><img class="g" src="img/home-menu.jpg" width="1280" height="720" loading="lazy" alt="Tema HOME em branco, com os jogos lado a lado e as bolinhas do sistema embaixo"><img src="img/home-preto.jpg" width="1280" height="720" loading="lazy" alt="Tema HOME em preto, com o cursor azul em volta da Loja"><img src="img/home-usuario.jpg" width="1280" height="720" loading="lazy" alt="Página do jogador no tema HOME, com nível, tempo de jogo e troféus"></div>
+ <div><h2>HOME <small class="novo">Novo</small></h2><p>O menu do console híbrido de 2017, com os seus jogos.</p>
+ <ul><li>Capas grandes lado a lado e o cursor que brilha</li><li>Em branco ou em preto</li><li>Tela de bloqueio e abertura com o clique</li><li>Álbum, controles e página do jogador próprios</li></ul>
+ <div class="ficha"><span class="on">Baixa pela Loja do mimic</span><span>700 fichas</span><span id="v-home" hidden></span></div>
+ <p class="promo" data-ate="2027-01-07T02:59:59Z" hidden><b>Lançamento: 350 fichas</b>até 6 de janeiro</p></div>
+</section>
+
 <section class="tema w" id="laminas">
  <div class="fotos"><img class="g" src="img/laminas-jogos.jpg" width="1280" height="720" alt="Painel verde do tema Lâminas com o cartão do jogador e a lista da biblioteca"><img src="img/laminas-guia.jpg" width="1280" height="720" loading="lazy" alt="O Guia, uma folha prateada aberta por cima do painel"><img src="img/laminas-abertura.jpg" width="1600" height="900" loading="lazy" alt="Abertura do tema: a esfera com o rosto do mimic e o nome"></div>
  <div><h2>Lâminas</h2><p>O painel de console de meados dos anos 2000, refeito para os seus jogos.</p>
  <ul><li>Cinco lâminas coloridas que deslizam na tela</li><li>O Guia abre por cima de qualquer tela</li><li>Troféus aparecem na pílula com a luz verde</li><li>Abertura completa e sons próprios</li></ul>
- <div class="ficha"><span class="on">Baixa pela Loja do mimic</span><span>1.000 fichas</span><span id="v-laminas" hidden></span></div>
+ <div class="ficha"><span class="on">Baixa pela Loja do mimic</span><span>600 fichas</span><span id="v-laminas" hidden></span></div>
  <p class="promo" data-ate="2027-01-07T02:59:59Z" hidden><b>Promoção de Natal: 250 fichas</b>até 6 de janeiro</p></div>
 </section>
 
@@ -66,7 +83,7 @@ footer{padding-block:28px 44px;border-top:1px solid var(--line);color:var(--mute
  <div class="fotos"><img class="g" src="img/xmb-menu.jpg" loading="lazy" alt="Menu do tema XMB com as categorias na horizontal sobre a fita de luz"><img src="img/xmb-jogo.jpg" loading="lazy" alt="Tema XMB com a arte do jogo enchendo a tela"></div>
  <div><h2>XMB</h2><p>Categorias na horizontal, jogos na vertical e a arte do jogo enchendo a tela.</p>
  <ul><li>Fita de luz que muda de cor com o mês</li><li>Feito para jogar no sofá, só com o controle</li><li>Música e sons próprios</li></ul>
- <div class="ficha"><span class="on">Já vem dentro do mimic</span><span>1.000 fichas</span></div>
+ <div class="ficha"><span class="on">Já vem dentro do mimic</span><span>500 fichas</span></div>
  <p class="promo" data-ate="2027-01-01T02:59:59Z" hidden><b>Promoção: 350 fichas</b>até 31 de dezembro</p></div>
 </section>
 
