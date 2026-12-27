@@ -4,11 +4,29 @@
                   {
                       "id":  "laminas",
                       "nome":  "Lâminas",
-                      "versao":  "1.0.0",
+                      "versao":  "1.0.1",
                       "mimicMin":  "2026.12.24.1",
-                      "arquivo":  "laminas-1.0.0.zip",
-                      "tamanho":  32708,
-                      "sha256":  "de6491cf4c288986236d854765907f8edc01c6d9a16eaec4bdfaea3410bcb9bf"
+                      "arquivo":  "laminas-1.0.1.zip",
+                      "tamanho":  32813,
+                      "sha256":  "b76e48f3cfdb7f19097b1312a08b6d95881d6c89b31b766d139084b9eea39fc4"
+                  },
+                  {
+                      "id":  "home",
+                      "nome":  "HOME",
+                      "versao":  "1.0.0",
+                      "mimicMin":  "2026.12.26.4",
+                      "arquivo":  "home-1.0.0.zip",
+                      "tamanho":  30136,
+                      "sha256":  "60917f9c174b4ebce86652d52499a90d021e6ecd2df8bdceee6ba425f0bf25cf"
+                  },
+                  {
+                      "id":  "central",
+                      "nome":  "Central",
+                      "versao":  "1.0.0",
+                      "mimicMin":  "2026.12.26.4",
+                      "arquivo":  "central-1.0.0.zip",
+                      "tamanho":  43559,
+                      "sha256":  "6360a0a20060711ebaa95cb60a46d1b88e46c1409b4dd21c032e7bf053cf212e"
                   }
               ]
 }
